@@ -1,0 +1,8 @@
+a = input("cual es tu nombre ") 
+b = input("cual es tu color fav ")
+c = input("cual es tu animal fav ")
+d = input("cual es tu comida  fav ")
+print("hola me llamo",a)
+print("mi color favorito es el", b)
+print("mi animal favorito es el",c) 
+print("mi comida favorita es la",d) 
